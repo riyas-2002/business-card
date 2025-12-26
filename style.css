@@ -5,6 +5,7 @@ body{
 
 .avatar{
     width: 150px;
+    border-radius: 30px;
 }
 
 .card{
@@ -22,4 +23,5 @@ body{
 }
 .border-blue{
     border-bottom: 5px solid #d8cefe ;
+
 }
